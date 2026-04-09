@@ -1,4 +1,3 @@
-# 
 # Translators:
 # Xiaoyuan Chen <cxy_uestc@163.com>, 2018
 # 敏超 马 <mcjoys@163.com>, 2021

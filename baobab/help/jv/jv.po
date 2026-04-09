@@ -1,4 +1,3 @@
-# 
 # Translators:
 # Ngalim Siregar <ngalim.siregar@gmail.com>, 2018
 # 

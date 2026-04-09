@@ -1,4 +1,3 @@
-# 
 # Translators:
 # Stefano Karapetsas <stefano@karapetsas.com>, 2018
 # Ivar Smolin <okul@linux.ee>, 2018

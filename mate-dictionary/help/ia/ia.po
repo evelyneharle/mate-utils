@@ -1,4 +1,3 @@
-# 
 # Translators:
 # Tea Coba <sleepwalkdroid@gmail.com>, 2018
 # SoftInterlingua <>, 2020

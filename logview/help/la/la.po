@@ -1,4 +1,3 @@
-# 
 # Translators:
 # Vendelín Slezák <klaykap@yandex.com>, 2018
 # Roger Herikstad, 2023

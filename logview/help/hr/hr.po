@@ -1,4 +1,3 @@
-# 
 # Translators:
 # Elvis M. Lukšić <meluksic@yahoo.com>, 2018
 # Ivica  Kolić <ikoli@yahoo.com>, 2019
